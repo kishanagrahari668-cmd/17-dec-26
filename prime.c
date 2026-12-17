@@ -11,7 +11,11 @@ int main()
             count++;
         }
     }
-    if(count == 2)
+    if(n<= 1)
+    {
+        printf("%d is not a prime number",n);
+    }
+    else if(count == 2)
     {
         printf("%d is a prime number");
 
